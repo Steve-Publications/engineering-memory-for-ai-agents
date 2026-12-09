@@ -1,6 +1,21 @@
 # Extracted Code Snippets — Engineering Memory for AI Agents
 
-All 88 fenced code blocks from `source.md`, one file per block.
+This repository contains all the code snippets extracted from *Engineering Memory
+for AI Agents* — a book that treats agent memory as an engineering discipline
+rather than a feature. The snippets cover the full stack of building memory for
+AI agents: memory taxonomies, schemas and data structures, storage backends
+(SQLite, PostgreSQL, graph databases), retrieval pipelines (BM25, vector
+search, hybrid ranking, rerankers), context engineering, memory architectures
+for different agent types, correctness, security, evaluation, observability,
+performance, and a staged roadmap from a minimal memory-enabled agent to a
+scalable production architecture.
+
+Everything here was pulled mechanically from `source.md`: all 88 fenced code
+blocks, one file per block, each traceable back to its exact location in the
+source. Use them as ready-to-adapt reference implementations while reading the
+book, or as starting points for your own agent memory systems.
+
+## How the snippets are organized
 
 **Naming:** `<seq>-<section-slug>.<ext>` — the sequence number is per-chapter,
 the slug comes from the section heading the snippet sits under (or its first lines,
