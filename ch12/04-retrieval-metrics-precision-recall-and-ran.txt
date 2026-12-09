@@ -1,0 +1,2 @@
+DCG@K = sum from i=1 to K of (rel_i / log2(i+1))
+nDCG@K = DCG@K / ideal_DCG@K

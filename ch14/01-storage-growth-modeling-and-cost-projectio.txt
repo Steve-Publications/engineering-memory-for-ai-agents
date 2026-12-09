@@ -1,0 +1,15 @@
+Assumptions:
+- 1,000 active users
+- 5 interactions per user per day = 5,000 interactions/day
+- 20% produce stored memories = 1,000 new memories/day
+- Average memory: 100 tokens of text + 1,536-dim float32 embedding
+
+Storage per memory:
+- Text and metadata: ~500 bytes
+- Embedding (1,536 × 4 bytes): ~6 KB
+- Index overhead: ~2-3× data size for HNSW
+- Total per memory: ~20-25 KB
+
+Daily growth: 1,000 × 25 KB = 25 MB/day
+Monthly growth: ~750 MB/month
+Yearly growth: ~9 GB/year

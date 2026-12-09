@@ -1,0 +1,6 @@
+{
+    "content": "Production uses Kubernetes for orchestration",
+    "valid_from": "2026-01-15T00:00:00Z",
+    "valid_until": null,
+    "observed_at": "2026-03-10T14:30:00Z"
+}

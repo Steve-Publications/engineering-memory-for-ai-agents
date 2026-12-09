@@ -1,0 +1,2 @@
+score(D, Q) = sum over terms t in Q of:
+    IDF(t) * (tf(t, D) * (k1 + 1)) / (tf(t, D) + k1 * (1 - b + b * |D| / avgdl))

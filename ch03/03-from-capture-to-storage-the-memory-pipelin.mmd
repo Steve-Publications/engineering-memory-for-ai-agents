@@ -1,0 +1,16 @@
+%% Chapter 03 | From Capture to Storage: The Memory Pipeline | mermaid | source.md line 437
+flowchart TB
+    subgraph read["Read path"]
+        direction LR
+        IL["Index lookup"] --> QP["Query processing"] --> RK["Ranking"] --> RT["Retrieval"]
+    end
+    subgraph write["Write path"]
+        direction LR
+        O["Observation"] --> R["Raw log"] --> C["Candidate selection"] --> E["Extraction"] --> S["Structuring"] --> ST["Storage"]
+    end
+    write --> read
+    read -. "inject into context" .-> write
+    classDef writeNode fill:#dbeafe,stroke:#1e40af,color:#1e3a8a
+    classDef readNode fill:#dcfce7,stroke:#166534,color:#14532d
+    class O,R,C,E,S,ST writeNode
+    class IL,QP,RK,RT readNode

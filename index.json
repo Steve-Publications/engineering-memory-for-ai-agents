@@ -1,0 +1,646 @@
+{
+  "ch02": [
+    {
+      "file": "ch02/01-snippet-flowchart-tb-am-agent-mem.mmd",
+      "section": null,
+      "lang": "mermaid",
+      "source_line": 110,
+      "lines": 25
+    }
+  ],
+  "ch03": [
+    {
+      "file": "ch03/01-extracting-facts-entities-and-relations.txt",
+      "section": "Extracting Facts, Entities and Relations",
+      "lang": "txt",
+      "source_line": 354,
+      "lines": 6
+    },
+    {
+      "file": "ch03/02-extracting-facts-entities-and-relations.json",
+      "section": "Extracting Facts, Entities and Relations",
+      "lang": "json",
+      "source_line": 383,
+      "lines": 8
+    },
+    {
+      "file": "ch03/03-from-capture-to-storage-the-memory-pipelin.mmd",
+      "section": "From Capture to Storage: The Memory Pipeline",
+      "lang": "mermaid",
+      "source_line": 437,
+      "lines": 15
+    }
+  ],
+  "ch04": [
+    {
+      "file": "ch04/01-designing-a-memory-schema.sql",
+      "section": "Designing a Memory Schema",
+      "lang": "sql",
+      "source_line": 491,
+      "lines": 18
+    },
+    {
+      "file": "ch04/02-designing-a-memory-schema.sql",
+      "section": "Designing a Memory Schema",
+      "lang": "sql",
+      "source_line": 524,
+      "lines": 14
+    },
+    {
+      "file": "ch04/03-importance-confidence-and-decay-scores.txt",
+      "section": "Importance, Confidence and Decay Scores",
+      "lang": "txt",
+      "source_line": 616,
+      "lines": 1
+    },
+    {
+      "file": "ch04/04-importance-confidence-and-decay-scores.txt",
+      "section": "Importance, Confidence and Decay Scores",
+      "lang": "txt",
+      "source_line": 631,
+      "lines": 1
+    },
+    {
+      "file": "ch04/05-deduplication-and-consolidation-strategies.py",
+      "section": "Deduplication and Consolidation Strategies",
+      "lang": "python",
+      "source_line": 652,
+      "lines": 5
+    },
+    {
+      "file": "ch04/06-temporal-versioning-and-history-tracking.sql",
+      "section": "Temporal Versioning and History Tracking",
+      "lang": "sql",
+      "source_line": 692,
+      "lines": 9
+    },
+    {
+      "file": "ch04/07-temporal-versioning-and-history-tracking.json",
+      "section": "Temporal Versioning and History Tracking",
+      "lang": "json",
+      "source_line": 712,
+      "lines": 6
+    },
+    {
+      "file": "ch04/08-forgetting-policies-and-expiration.sql",
+      "section": "Forgetting Policies and Expiration",
+      "lang": "sql",
+      "source_line": 738,
+      "lines": 5
+    },
+    {
+      "file": "ch04/09-forgetting-policies-and-expiration.py",
+      "section": "Forgetting Policies and Expiration",
+      "lang": "python",
+      "source_line": 758,
+      "lines": 12
+    }
+  ],
+  "ch05": [
+    {
+      "file": "ch05/01-in-memory-structures-and-file-based-storag.py",
+      "section": "In-Memory Structures and File-Based Storage",
+      "lang": "python",
+      "source_line": 787,
+      "lines": 30
+    },
+    {
+      "file": "ch05/02-in-memory-structures-and-file-based-storag.py",
+      "section": "In-Memory Structures and File-Based Storage",
+      "lang": "python",
+      "source_line": 824,
+      "lines": 28
+    },
+    {
+      "file": "ch05/03-sqlite-with-full-text-search-fts5.py",
+      "section": "SQLite with Full-Text Search (FTS5)",
+      "lang": "python",
+      "source_line": 877,
+      "lines": 132
+    },
+    {
+      "file": "ch05/04-postgresql-for-structured-memory-at-scale.sql",
+      "section": "PostgreSQL for Structured Memory at Scale",
+      "lang": "sql",
+      "source_line": 1043,
+      "lines": 48
+    },
+    {
+      "file": "ch05/05-postgresql-for-structured-memory-at-scale.py",
+      "section": "PostgreSQL for Structured Memory at Scale",
+      "lang": "python",
+      "source_line": 1104,
+      "lines": 26
+    },
+    {
+      "file": "ch05/06-graph-databases-for-relational-memory.cyp",
+      "section": "Graph Databases for Relational Memory",
+      "lang": "cypher",
+      "source_line": 1211,
+      "lines": 22
+    },
+    {
+      "file": "ch05/07-graph-databases-for-relational-memory.cyp",
+      "section": "Graph Databases for Relational Memory",
+      "lang": "cypher",
+      "source_line": 1238,
+      "lines": 5
+    }
+  ],
+  "ch06": [
+    {
+      "file": "ch06/01-lexical-retrieval-with-bm25.txt",
+      "section": "Lexical Retrieval with BM25",
+      "lang": "txt",
+      "source_line": 1271,
+      "lines": 2
+    },
+    {
+      "file": "ch06/02-lexical-retrieval-with-bm25.py",
+      "section": "Lexical Retrieval with BM25",
+      "lang": "python",
+      "source_line": 1288,
+      "lines": 18
+    },
+    {
+      "file": "ch06/03-vector-similarity-search-internals.txt",
+      "section": "Vector Similarity Search Internals",
+      "lang": "txt",
+      "source_line": 1317,
+      "lines": 1
+    },
+    {
+      "file": "ch06/04-hybrid-retrieval-combining-lexical-and-sem.mmd",
+      "section": "Hybrid Retrieval: Combining Lexical and Semantic",
+      "lang": "mermaid",
+      "source_line": 1349,
+      "lines": 14
+    },
+    {
+      "file": "ch06/05-hybrid-retrieval-combining-lexical-and-sem.py",
+      "section": "Hybrid Retrieval: Combining Lexical and Semantic",
+      "lang": "python",
+      "source_line": 1376,
+      "lines": 2
+    },
+    {
+      "file": "ch06/06-hybrid-retrieval-combining-lexical-and-sem.txt",
+      "section": "Hybrid Retrieval: Combining Lexical and Semantic",
+      "lang": "txt",
+      "source_line": 1387,
+      "lines": 1
+    },
+    {
+      "file": "ch06/07-hybrid-retrieval-combining-lexical-and-sem.py",
+      "section": "Hybrid Retrieval: Combining Lexical and Semantic",
+      "lang": "python",
+      "source_line": 1395,
+      "lines": 22
+    },
+    {
+      "file": "ch06/08-hybrid-retrieval-combining-lexical-and-sem.py",
+      "section": "Hybrid Retrieval: Combining Lexical and Semantic",
+      "lang": "python",
+      "source_line": 1424,
+      "lines": 12
+    },
+    {
+      "file": "ch06/09-metadata-filtering-and-constrained-search.sql",
+      "section": "Metadata Filtering and Constrained Search",
+      "lang": "sql",
+      "source_line": 1458,
+      "lines": 4
+    },
+    {
+      "file": "ch06/10-reciprocal-rank-fusion-and-multi-signal-ra.py",
+      "section": "Reciprocal Rank Fusion and Multi-Signal Ranking",
+      "lang": "python",
+      "source_line": 1482,
+      "lines": 11
+    },
+    {
+      "file": "ch06/11-rerankers-and-cross-encoders.py",
+      "section": "Rerankers and Cross-Encoders",
+      "lang": "python",
+      "source_line": 1526,
+      "lines": 18
+    },
+    {
+      "file": "ch06/12-temporal-and-graph-based-retrieval.sql",
+      "section": "Temporal and Graph-Based Retrieval",
+      "lang": "sql",
+      "source_line": 1564,
+      "lines": 12
+    },
+    {
+      "file": "ch06/13-temporal-and-graph-based-retrieval.cyp",
+      "section": "Temporal and Graph-Based Retrieval",
+      "lang": "cypher",
+      "source_line": 1583,
+      "lines": 7
+    }
+  ],
+  "ch07": [
+    {
+      "file": "ch07/01-token-budgets-and-context-constraints.py",
+      "section": "Token Budgets and Context Constraints",
+      "lang": "python",
+      "source_line": 1636,
+      "lines": 20
+    },
+    {
+      "file": "ch07/02-relevance-vs-recency-in-memory-selection.py",
+      "section": "Relevance vs Recency in Memory Selection",
+      "lang": "python",
+      "source_line": 1679,
+      "lines": 37
+    },
+    {
+      "file": "ch07/03-dynamic-context-assembly-strategies.txt",
+      "section": "Dynamic Context Assembly Strategies",
+      "lang": "txt",
+      "source_line": 1747,
+      "lines": 4
+    },
+    {
+      "file": "ch07/04-hierarchical-and-recursive-summarization.py",
+      "section": "Hierarchical and Recursive Summarization",
+      "lang": "python",
+      "source_line": 1771,
+      "lines": 13
+    },
+    {
+      "file": "ch07/05-hierarchical-and-recursive-summarization.mmd",
+      "section": "Hierarchical and Recursive Summarization",
+      "lang": "mermaid",
+      "source_line": 1796,
+      "lines": 6
+    },
+    {
+      "file": "ch07/06-memory-scopes-namespaces-and-isolation.sql",
+      "section": "Memory Scopes, Namespaces and Isolation",
+      "lang": "sql",
+      "source_line": 1828,
+      "lines": 5
+    },
+    {
+      "file": "ch07/07-prompt-construction-with-retrieved-memorie.txt",
+      "section": "Prompt Construction with Retrieved Memories",
+      "lang": "txt",
+      "source_line": 1846,
+      "lines": 10
+    },
+    {
+      "file": "ch07/08-prompt-construction-with-retrieved-memorie.txt",
+      "section": "Prompt Construction with Retrieved Memories",
+      "lang": "txt",
+      "source_line": 1863,
+      "lines": 2
+    },
+    {
+      "file": "ch07/09-prompt-construction-with-retrieved-memorie.txt",
+      "section": "Prompt Construction with Retrieved Memories",
+      "lang": "txt",
+      "source_line": 1872,
+      "lines": 4
+    }
+  ],
+  "ch08": [
+    {
+      "file": "ch08/01-memory-for-tool-using-agents.json",
+      "section": "Memory for Tool-Using Agents",
+      "lang": "json",
+      "source_line": 1906,
+      "lines": 12
+    },
+    {
+      "file": "ch08/02-coding-agents-and-repository-aware-memory.json",
+      "section": "Coding Agents and Repository-Aware Memory",
+      "lang": "json",
+      "source_line": 1961,
+      "lines": 8
+    },
+    {
+      "file": "ch08/03-research-agents-and-long-horizon-reasoning.json",
+      "section": "Research Agents and Long-Horizon Reasoning",
+      "lang": "json",
+      "source_line": 2004,
+      "lines": 13
+    },
+    {
+      "file": "ch08/04-personal-assistants-and-user-centric-memor.py",
+      "section": "Personal Assistants and User-Centric Memory",
+      "lang": "python",
+      "source_line": 2102,
+      "lines": 11
+    },
+    {
+      "file": "ch08/05-autonomous-workflows-plans-and-checkpoints.json",
+      "section": "Autonomous Workflows, Plans and Checkpoints",
+      "lang": "json",
+      "source_line": 2170,
+      "lines": 15
+    }
+  ],
+  "ch09": [
+    {
+      "file": "ch09/01-vendor-independent-memory-architecture.mmd",
+      "section": "Vendor-Independent Memory Architecture",
+      "lang": "mermaid",
+      "source_line": 2234,
+      "lines": 11
+    },
+    {
+      "file": "ch09/02-integrating-with-model-apis-and-tool-calli.json",
+      "section": "Integrating with Model APIs and Tool Calling",
+      "lang": "json",
+      "source_line": 2271,
+      "lines": 24
+    },
+    {
+      "file": "ch09/03-integrating-with-model-apis-and-tool-calli.json",
+      "section": "Integrating with Model APIs and Tool Calling",
+      "lang": "json",
+      "source_line": 2300,
+      "lines": 8
+    },
+    {
+      "file": "ch09/04-integrating-with-model-apis-and-tool-calli.txt",
+      "section": "Integrating with Model APIs and Tool Calling",
+      "lang": "txt",
+      "source_line": 2327,
+      "lines": 4
+    },
+    {
+      "file": "ch09/05-the-model-context-protocol-mcp-for-memory.py",
+      "section": "The Model Context Protocol (MCP) for Memory Tools",
+      "lang": "python",
+      "source_line": 2348,
+      "lines": 24
+    },
+    {
+      "file": "ch09/06-designing-a-memory-service-api.txt",
+      "section": "Designing a Memory Service API",
+      "lang": "txt",
+      "source_line": 2422,
+      "lines": 6
+    },
+    {
+      "file": "ch09/07-designing-a-memory-service-api.txt",
+      "section": "Designing a Memory Service API",
+      "lang": "txt",
+      "source_line": 2433,
+      "lines": 1
+    },
+    {
+      "file": "ch09/08-designing-a-memory-service-api.json",
+      "section": "Designing a Memory Service API",
+      "lang": "json",
+      "source_line": 2449,
+      "lines": 15
+    },
+    {
+      "file": "ch09/09-designing-a-memory-service-api.txt",
+      "section": "Designing a Memory Service API",
+      "lang": "txt",
+      "source_line": 2471,
+      "lines": 3
+    }
+  ],
+  "ch10": [
+    {
+      "file": "ch10/01-contradictions-and-conflicting-information.py",
+      "section": "Contradictions and Conflicting Information",
+      "lang": "python",
+      "source_line": 2530,
+      "lines": 18
+    },
+    {
+      "file": "ch10/02-contradictions-and-conflicting-information.txt",
+      "section": "Contradictions and Conflicting Information",
+      "lang": "txt",
+      "source_line": 2560,
+      "lines": 4
+    },
+    {
+      "file": "ch10/03-concurrency-race-conditions-and-consistenc.sql",
+      "section": "Concurrency, Race Conditions and Consistency",
+      "lang": "sql",
+      "source_line": 2635,
+      "lines": 3
+    },
+    {
+      "file": "ch10/04-concurrency-race-conditions-and-consistenc.py",
+      "section": "Concurrency, Race Conditions and Consistency",
+      "lang": "python",
+      "source_line": 2647,
+      "lines": 6
+    },
+    {
+      "file": "ch10/05-backups-migrations-and-disaster-recovery.sql",
+      "section": "Backups, Migrations and Disaster Recovery",
+      "lang": "sql",
+      "source_line": 2686,
+      "lines": 7
+    }
+  ],
+  "ch11": [
+    {
+      "file": "ch11/01-access-control-and-tenant-isolation.sql",
+      "section": "Access Control and Tenant Isolation",
+      "lang": "sql",
+      "source_line": 2738,
+      "lines": 10
+    },
+    {
+      "file": "ch11/02-access-control-and-tenant-isolation.py",
+      "section": "Access Control and Tenant Isolation",
+      "lang": "python",
+      "source_line": 2764,
+      "lines": 19
+    },
+    {
+      "file": "ch11/03-handling-secrets-and-sensitive-data.py",
+      "section": "Handling Secrets and Sensitive Data",
+      "lang": "python",
+      "source_line": 2826,
+      "lines": 24
+    },
+    {
+      "file": "ch11/04-prompt-injection-through-stored-memories.txt",
+      "section": "Prompt Injection Through Stored Memories",
+      "lang": "txt",
+      "source_line": 2885,
+      "lines": 6
+    },
+    {
+      "file": "ch11/05-deletion-retention-and-auditability.sql",
+      "section": "Deletion, Retention and Auditability",
+      "lang": "sql",
+      "source_line": 2932,
+      "lines": 9
+    }
+  ],
+  "ch12": [
+    {
+      "file": "ch12/01-retrieval-metrics-precision-recall-and-ran.txt",
+      "section": "Retrieval Metrics: Precision, Recall and Ranking",
+      "lang": "txt",
+      "source_line": 2973,
+      "lines": 1
+    },
+    {
+      "file": "ch12/02-retrieval-metrics-precision-recall-and-ran.txt",
+      "section": "Retrieval Metrics: Precision, Recall and Ranking",
+      "lang": "txt",
+      "source_line": 2981,
+      "lines": 1
+    },
+    {
+      "file": "ch12/03-retrieval-metrics-precision-recall-and-ran.txt",
+      "section": "Retrieval Metrics: Precision, Recall and Ranking",
+      "lang": "txt",
+      "source_line": 2995,
+      "lines": 1
+    },
+    {
+      "file": "ch12/04-retrieval-metrics-precision-recall-and-ran.txt",
+      "section": "Retrieval Metrics: Precision, Recall and Ranking",
+      "lang": "txt",
+      "source_line": 3003,
+      "lines": 2
+    }
+  ],
+  "ch13": [
+    {
+      "file": "ch13/01-memory-traces-and-retrieval-logs.json",
+      "section": "Memory Traces and Retrieval Logs",
+      "lang": "json",
+      "source_line": 3183,
+      "lines": 19
+    },
+    {
+      "file": "ch13/02-ranking-explanations-and-decision-auditing.json",
+      "section": "Ranking Explanations and Decision Auditing",
+      "lang": "json",
+      "source_line": 3232,
+      "lines": 11
+    },
+    {
+      "file": "ch13/03-token-accounting-and-context-visibility.py",
+      "section": "Token Accounting and Context Visibility",
+      "lang": "python",
+      "source_line": 3271,
+      "lines": 18
+    },
+    {
+      "file": "ch13/04-token-accounting-and-context-visibility.txt",
+      "section": "Token Accounting and Context Visibility",
+      "lang": "txt",
+      "source_line": 3300,
+      "lines": 1
+    }
+  ],
+  "ch14": [
+    {
+      "file": "ch14/01-storage-growth-modeling-and-cost-projectio.txt",
+      "section": "Storage Growth Modeling and Cost Projections",
+      "lang": "txt",
+      "source_line": 3484,
+      "lines": 15
+    },
+    {
+      "file": "ch14/02-caching-batching-and-throughput.py",
+      "section": "Caching, Batching and Throughput",
+      "lang": "python",
+      "source_line": 3548,
+      "lines": 6
+    }
+  ],
+  "ch15": [
+    {
+      "file": "ch15/01-stage-1-minimal-memory-with-conversation-h.py",
+      "section": "Stage 1: Minimal Memory with Conversation History",
+      "lang": "python",
+      "source_line": 3656,
+      "lines": 56
+    },
+    {
+      "file": "ch15/02-stage-2-persistent-structured-memory-in-sq.py",
+      "section": "Stage 2: Persistent Structured Memory in SQLite",
+      "lang": "python",
+      "source_line": 3734,
+      "lines": 149
+    },
+    {
+      "file": "ch15/03-stage-3-lexical-and-semantic-retrieval-wit.py",
+      "section": "Stage 3: Lexical and Semantic Retrieval with Hybrid Ranking",
+      "lang": "python",
+      "source_line": 3911,
+      "lines": 138
+    },
+    {
+      "file": "ch15/04-stage-4-consolidation-forgetting-and-tempo.py",
+      "section": "Stage 4: Consolidation, Forgetting and Temporal Reasoning",
+      "lang": "python",
+      "source_line": 4077,
+      "lines": 31
+    },
+    {
+      "file": "ch15/05-stage-4-consolidation-forgetting-and-tempo.py",
+      "section": "Stage 4: Consolidation, Forgetting and Temporal Reasoning",
+      "lang": "python",
+      "source_line": 4113,
+      "lines": 41
+    },
+    {
+      "file": "ch15/06-stage-4-consolidation-forgetting-and-tempo.py",
+      "section": "Stage 4: Consolidation, Forgetting and Temporal Reasoning",
+      "lang": "python",
+      "source_line": 4159,
+      "lines": 23
+    },
+    {
+      "file": "ch15/07-stage-4-consolidation-forgetting-and-tempo.sql",
+      "section": "Stage 4: Consolidation, Forgetting and Temporal Reasoning",
+      "lang": "sql",
+      "source_line": 4187,
+      "lines": 32
+    },
+    {
+      "file": "ch15/08-stage-5-provenance-evaluation-observabilit.sql",
+      "section": "Stage 5: Provenance, Evaluation, Observability and Security",
+      "lang": "sql",
+      "source_line": 4234,
+      "lines": 5
+    },
+    {
+      "file": "ch15/09-stage-5-provenance-evaluation-observabilit.py",
+      "section": "Stage 5: Provenance, Evaluation, Observability and Security",
+      "lang": "python",
+      "source_line": 4246,
+      "lines": 25
+    },
+    {
+      "file": "ch15/10-stage-5-provenance-evaluation-observabilit.py",
+      "section": "Stage 5: Provenance, Evaluation, Observability and Security",
+      "lang": "python",
+      "source_line": 4278,
+      "lines": 40
+    },
+    {
+      "file": "ch15/11-stage-6-scalable-multi-agent-production-ar.mmd",
+      "section": "Stage 6: Scalable Multi-Agent Production Architecture",
+      "lang": "mermaid",
+      "source_line": 4341,
+      "lines": 14
+    },
+    {
+      "file": "ch15/12-stage-6-scalable-multi-agent-production-ar.sql",
+      "section": "Stage 6: Scalable Multi-Agent Production Architecture",
+      "lang": "sql",
+      "source_line": 4368,
+      "lines": 34
+    }
+  ]
+}

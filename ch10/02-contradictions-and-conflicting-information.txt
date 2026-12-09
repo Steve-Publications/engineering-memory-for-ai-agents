@@ -1,0 +1,4 @@
+=== CONFLICTING INFORMATION ===
+Memory A (Aug 2026, from user): Production uses PostgreSQL 16
+Memory B (March 2026, from config analysis): Production uses PostgreSQL 15
+Note: These memories conflict. Please verify with the user or check current configuration.

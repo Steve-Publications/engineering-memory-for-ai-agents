@@ -1,0 +1,15 @@
+{
+    "type": "plan",
+    "task_id": "deploy-v2.3.1",
+    "goal": "Deploy version 2.3.1 to production",
+    "steps": [
+        {"id": 1, "action": "run_tests", "status": "completed"},
+        {"id": 2, "action": "build_artifact", "status": "completed"},
+        {"id": 3, "action": "deploy_staging", "status": "completed"},
+        {"id": 4, "action": "run_integration_tests", "status": "in_progress"},
+        {"id": 5, "action": "request_approval", "status": "pending"},
+        {"id": 6, "action": "deploy_production", "status": "pending"}
+    ],
+    "created_at": "2026-08-13T09:00:00Z",
+    "last_updated": "2026-08-13T11:30:00Z"
+}

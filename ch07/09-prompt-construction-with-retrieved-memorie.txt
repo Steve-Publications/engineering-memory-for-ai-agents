@@ -1,0 +1,4 @@
+=== CONFLICTING INFORMATION ===
+- Memory A (March 2026): Production uses PostgreSQL 15
+- Memory B (June 2026): Migrated production to PostgreSQL 16
+Note: These memories conflict. The more recent memory suggests version 16 is current.

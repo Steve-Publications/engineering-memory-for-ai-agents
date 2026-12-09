@@ -1,0 +1,19 @@
+{
+    "timestamp": "2026-08-13T14:30:00.123Z",
+    "event": "memory_retrieval",
+    "session_id": "sess-abc123",
+    "user_id": "user-456",
+    "query": "What version of PostgreSQL are we using?",
+    "retrieval_methods": ["bm25", "vector"],
+    "fusion_method": "rrf",
+    "results_count": 8,
+    "top_results": [
+        {"id": "mem-001", "score": 0.92, "method": "hybrid", "content_preview": "Production database is PostgreSQL 15"},
+        {"id": "mem-002", "score": 0.78, "method": "hybrid", "content_preview": "Considering migration to PostgreSQL 16"}
+    ],
+    "included_in_prompt": ["mem-001", "mem-002"],
+    "excluded_from_prompt": ["mem-003"],
+    "exclusion_reason": "token_budget_exceeded",
+    "latency_ms": 45,
+    "tokens_used": 156
+}

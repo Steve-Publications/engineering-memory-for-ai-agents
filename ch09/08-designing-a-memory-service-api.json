@@ -1,0 +1,15 @@
+{
+    "results": [
+        {
+            "id": "mem-abc123",
+            "content": "Production database is PostgreSQL 15",
+            "type": "semantic",
+            "confidence": 0.9,
+            "relevance_score": 0.87,
+            "created_at": "2026-03-15T10:30:00Z",
+            "source": "user_statement"
+        }
+    ],
+    "total_available": 47,
+    "search_mode": "hybrid"
+}

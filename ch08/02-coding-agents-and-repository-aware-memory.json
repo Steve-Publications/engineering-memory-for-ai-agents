@@ -1,0 +1,8 @@
+{
+    "type": "repository_knowledge",
+    "project_id": "proj-alpha",
+    "fact": "Authentication module uses JWT tokens with 24-hour expiry; refresh tokens stored in HTTP-only cookies",
+    "source": "code analysis of auth/jwt_handler.py",
+    "last_verified": "2026-08-01T00:00:00Z",
+    "confidence": 0.9
+}

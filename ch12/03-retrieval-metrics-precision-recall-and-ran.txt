@@ -1,0 +1,1 @@
+MRR = average over queries of (1 / rank_of_first_relevant_result)

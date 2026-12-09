@@ -1,0 +1,15 @@
+%% Chapter 15 | Stage 6: Scalable Multi-Agent Production Architecture | mermaid | source.md line 4341
+flowchart TB
+    subgraph fleet["Agent fleet"]
+        direction LR
+        A1["Agent 1"] ~~~ A2["Agent 2"] ~~~ A3["Agent 3"]
+    end
+    API["Memory service API<br/>(authentication, RBAC, rate limiting)"]
+    subgraph storage["Storage tier"]
+        direction LR
+        RR["Read replicas<br/>(PostgreSQL)"] ~~~ PR["Primary, writes<br/>(PostgreSQL + pgvector)"] ~~~ BK["Backups<br/>(S3 + offsite)"]
+    end
+    fleet --> API --> storage
+    style API fill:#fef9c3,stroke:#854d0e,color:#713f12
+    style fleet fill:#dbeafe,stroke:#1e40af,color:#1e3a8a
+    style storage fill:#dcfce7,stroke:#166534,color:#14532d

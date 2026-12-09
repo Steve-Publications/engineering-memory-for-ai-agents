@@ -1,0 +1,11 @@
+{
+    "memory_id": "mem-001",
+    "bm25_score": 12.4,
+    "bm25_rank": 2,
+    "cosine_similarity": 0.87,
+    "vector_rank": 1,
+    "rrf_score": 0.0325,
+    "final_rank": 1,
+    "filters_applied": ["user_scope", "is_active"],
+    "included": true
+}

@@ -1,0 +1,26 @@
+%% Chapter 02 | General | mermaid | source.md line 110
+flowchart TB
+    AM["Agent memory"]
+    AM --> WM["Working memory<br/>(the context window)"]
+    AM --> LT["Cognitive long-term"]
+    AM --> OP["Operational"]
+    AM --> SH["Shared multi-agent"]
+    LT --> EP["Episodic<br/>(interaction histories)"]
+    LT --> SE["Semantic<br/>(facts and knowledge)"]
+    LT --> PR["Procedural<br/>(skills and patterns)"]
+    OP --> EN["Entity and user<br/>(domain objects, profiles)"]
+    OP --> TA["Task<br/>(work item state)"]
+    OP --> EV["Environmental<br/>(external system state)"]
+    SH --> CE["Centralized store"]
+    SH --> FE["Federated stores"]
+    SH --> HI["Hierarchical tiers"]
+    style WM fill:#dbeafe,stroke:#1e40af,color:#1e3a8a
+    style EP fill:#dcfce7,stroke:#166534,color:#14532d
+    style SE fill:#dcfce7,stroke:#166534,color:#14532d
+    style PR fill:#dcfce7,stroke:#166534,color:#14532d
+    style EN fill:#fef9c3,stroke:#854d0e,color:#713f12
+    style TA fill:#fef9c3,stroke:#854d0e,color:#713f12
+    style EV fill:#fef9c3,stroke:#854d0e,color:#713f12
+    style CE fill:#fae8ff,stroke:#86198f,color:#701a75
+    style FE fill:#fae8ff,stroke:#86198f,color:#701a75
+    style HI fill:#fae8ff,stroke:#86198f,color:#701a75

@@ -1,0 +1,6 @@
+POST /memories              - Store a new memory
+GET  /memories/{id}         - Retrieve a specific memory by ID
+DELETE /memories/{id}       - Delete a memory (or soft-delete)
+GET  /memories/search       - Search memories with query parameters
+PUT  /memories/{id}         - Update an existing memory
+GET  /memories/user/{uid}   - List all memories for a user

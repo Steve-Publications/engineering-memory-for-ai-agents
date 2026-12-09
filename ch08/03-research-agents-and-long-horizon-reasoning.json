@@ -1,0 +1,13 @@
+{
+    "type": "research_finding",
+    "content": "Transformer attention mechanisms scale quadratically with sequence length",
+    "source": {
+        "title": "Attention Is All You Need",
+        "authors": ["Vaswani et al."],
+        "year": 2017,
+        "url": "https://arxiv.org/abs/1706.03762"
+    },
+    "retrieved_at": "2026-08-10T14:00:00Z",
+    "verified": true,
+    "confidence": 0.95
+}

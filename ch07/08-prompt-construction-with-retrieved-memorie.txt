@@ -1,0 +1,2 @@
+- User stated they prefer concise responses (from conversation on July 20)
+- API documentation indicates rate limit of 100 req/min (source: internal wiki)

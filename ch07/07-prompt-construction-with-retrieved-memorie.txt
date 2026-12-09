@@ -1,0 +1,10 @@
+=== RELEVANT BACKGROUND ===
+- User prefers Python for data processing (confidence: high)
+- Production database is PostgreSQL 15 (last confirmed: March 2026)
+
+=== RECENT ACTIVITY ===
+- On Aug 10, user reported timeout errors in the payments API
+- On Aug 12, deployment to staging succeeded after connection pool fix
+
+=== RELATED DECISIONS ===
+- Team decided to use async/await pattern for all database operations (Aug 5)

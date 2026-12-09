@@ -1,0 +1,8 @@
+{
+    "type": "event",
+    "summary": "User reported timeout errors in payments API",
+    "timestamp": "2026-03-15T14:30:00Z",
+    "entities": ["payments-api", "user-123"],
+    "outcome": "Root cause identified as connection pool exhaustion",
+    "confidence": 0.9
+}

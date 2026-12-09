@@ -1,0 +1,3 @@
+POST /memories/batch/store   - Store multiple memories in one request
+POST /memories/batch/delete  - Delete multiple memories
+POST /memories/batch/search  - Search with multiple queries (for parallel retrieval)

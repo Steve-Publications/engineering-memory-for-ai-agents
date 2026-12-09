@@ -1,0 +1,15 @@
+%% Chapter 06 | Hybrid Retrieval: Combining Lexical and Semantic | mermaid | source.md line 1349
+flowchart LR
+    Q["Query"] --> BM["BM25<br/>lexical search"]
+    Q --> VS["Vector<br/>similarity search"]
+    MC["Metadata<br/>constraints"] -. constrain .-> BM
+    MC -. constrain .-> VS
+    BM --> RRF["Reciprocal<br/>rank fusion"]
+    VS --> RRF
+    RRF --> RE["Reranker<br/>(cross-encoder)"]
+    RE --> TK["Top-K memories"]
+    style BM fill:#dbeafe,stroke:#1e40af,color:#1e3a8a
+    style VS fill:#dbeafe,stroke:#1e40af,color:#1e3a8a
+    style RRF fill:#fef9c3,stroke:#854d0e,color:#713f12
+    style RE fill:#dcfce7,stroke:#166534,color:#14532d
+    style TK fill:#dcfce7,stroke:#166534,color:#14532d

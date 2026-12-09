@@ -1,0 +1,4 @@
+search_memory results:
+1. [HIGH CONFIDENCE] Production database is PostgreSQL 15 (source: user statement, Aug 2026)
+2. [MEDIUM CONFIDENCE] Connection pool size set to 20 (source: config file analysis, July 2026)
+3. [LOW CONFIDENCE] Considering migration to PostgreSQL 16 (source: team discussion, June 2026)

@@ -1,0 +1,1 @@
+effective_importance(t) = initial_importance * e^(-lambda * t)

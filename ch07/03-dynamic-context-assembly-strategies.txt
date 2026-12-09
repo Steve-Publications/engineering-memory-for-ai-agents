@@ -1,0 +1,4 @@
+Agent: "I recall that you mentioned PostgreSQL earlier, but I want to verify the version. Let me search my memory."
+[Agent calls memory_search tool with query "PostgreSQL version"]
+System: Returns specific memories about PostgreSQL configuration
+Agent: "Based on my records, your production database is PostgreSQL 15. Is that still current?"

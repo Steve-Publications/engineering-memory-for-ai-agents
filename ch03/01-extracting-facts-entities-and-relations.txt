@@ -1,0 +1,6 @@
+Extract factual statements from the following conversation turn.
+Each fact should be a single declarative sentence about the user, environment or domain.
+Do not extract opinions, questions or greetings.
+Output as JSON array of objects with fields: fact (string), confidence (0-1).
+
+Conversation: "{turn}"

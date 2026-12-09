@@ -1,0 +1,12 @@
+{
+    "type": "tool_observation",
+    "tool": "api_call",
+    "parameters": {"endpoint": "/health", "service": "payments"},
+    "outcome": "success",
+    "extracted_facts": [
+        "Payments service health check returned status 200 at 2026-08-13T10:30:00Z",
+        "Payments service response time: 45ms"
+    ],
+    "timestamp": "2026-08-13T10:30:00Z",
+    "confidence": 0.95
+}

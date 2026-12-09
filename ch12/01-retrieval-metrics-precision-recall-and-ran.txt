@@ -1,0 +1,1 @@
+Precision@K = (relevant memories in top K) / K

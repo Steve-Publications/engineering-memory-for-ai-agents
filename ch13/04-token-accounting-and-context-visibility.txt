@@ -1,0 +1,1 @@
+Total cost per interaction = base_model_cost + embedding_cost + retrieval_compute_cost + memory_tokens_cost

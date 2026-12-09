@@ -1,0 +1,12 @@
+%% Chapter 09 | Vendor-Independent Memory Architecture | mermaid | source.md line 2234
+flowchart LR
+    AF["Agent framework<br/>(LangChain, CrewAI, custom)"] --> IA["Integration adapter"]
+    MP["Model provider<br/>(OpenAI, Anthropic, etc.)"] --> TCP["Tool calling protocol"]
+    IA --> API["Memory API"]
+    TCP --> API
+    API --> RET["Retrieval layer"] --> STO["Storage layer"]
+    style AF fill:#dbeafe,stroke:#1e40af,color:#1e3a8a
+    style MP fill:#dbeafe,stroke:#1e40af,color:#1e3a8a
+    style API fill:#fef9c3,stroke:#854d0e,color:#713f12
+    style RET fill:#dcfce7,stroke:#166534,color:#14532d
+    style STO fill:#dcfce7,stroke:#166534,color:#14532d

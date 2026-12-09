@@ -1,0 +1,8 @@
+{
+    "name": "search_memory",
+    "arguments": {
+        "query": "PostgreSQL version production database",
+        "scope": "semantic_facts",
+        "limit": 5
+    }
+}
